@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MODA PREMIUM | Estilo Exclusivo</title>
+    <meta name="description" content="Descubre la última colección de moda premium. Ropa exclusiva para destacar tu estilo.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Icons (Phosphor Icons or FontAwesome - using Phosphor via CDN for performance/aesthetics) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header id="header">
+        <div class="container nav-wrapper">
+            <a href="#" class="logo">MODA<span class="accent">.</span></a>
+            <nav id="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Inicio</a></li>
+                    <li><a href="#featured">Colección</a></li>
+                    <li><a href="#about">Nosotros</a></li>
+                    <li><a href="#contact">Contacto</a></li>
+                </ul>
+                <button id="close-menu" class="icon-btn mobile-only" aria-label="Cerrar menú">
+                    <i class="ph ph-x"></i>
+                </button>
+            </nav>
+            <div class="nav-actions">
+                <button id="cart-btn" class="icon-btn" aria-label="Carrito de compras">
+                    <i class="ph ph-shopping-bag"></i>
+                    <span id="cart-count">0</span>
+                </button>
+                <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Abrir menú">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Overlay for mobile menu -->
+    <div id="overlay"></div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <span class="hero-subtitle">Nueva Colección 2025</span>
+                <h1>Redefine Tu <br> <span class="text-gradient">Estilo Personal</span></h1>
+                <p>Moda minimalista y elegante para quienes buscan destacar sin esfuerzo.</p>
+                <a href="#featured" class="btn btn-primary">Ver Colección</a>
+            </div>
+            <!-- Background image will be set via CSS or an img tag -->
+        </section>
+
+        <!-- Featured Products -->
+        <section id="featured" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Destacados</h2>
+                    <p>Las prendas más exclusivas de la temporada.</p>
+                </div>
+                <!-- Product Grid will be populated by JS or static HTML -->
+                <div class="product-grid" id="product-grid">
+                    <!-- Products will go here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Cart Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Tu Carrito</h3>
+            <button id="close-cart" class="icon-btn"><i class="ph ph-x"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <p class="empty-cart-msg">Tu carrito está vacío.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total-row">
+                <span>Total:</span>
+                <span id="cart-total">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-full">Proceder al Pago</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>MODA.</h3>
+                <p>Estilo y calidad premium para ti.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Enlaces</h4>
+                <a href="#">Inicio</a>
+                <a href="#">Colección</a>
+                <a href="#">Términos</a>
+            </div>
+            <div class="footer-col">
+                <h4>Síguenos</h4>
+                <div class="social-links">
+                    <a href="#"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#"><i class="ph ph-facebook-logo"></i></a>
+                    <a href="#"><i class="ph ph-twitter-logo"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 MODA. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
